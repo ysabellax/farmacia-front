@@ -9,13 +9,19 @@ function Footer() {
             <div className="flex justify-center bg-red-400 text-white">
                 <div className="container flex flex-col items-center py-4">
                     <p className='text-xl font-bold'>
-                            FarmaGen Ysabella Santos | Copyright: {data}
+                            Bellafarma Ysabella Santos | Copyright: {data}
                         </p>
                     <p className='text-lg'>Acesse nossas redes sociais</p>
                     <div className='flex gap-2'>
-                        <LinkedinLogo size={48} weight='bold' />
-                        <InstagramLogo size={48} weight='bold' />
-                        <FacebookLogo size={48} weight='bold' />
+	                    <a href="https://www.linkedin.com/in/seu_usuario" target="_blank">
+    	                    <LinkedinLogo size={48} weight='bold' />
+                        </a>
+                        <a href="https://www.instagram.com/seu_usuario" target="_blank">
+    	                    <InstagramLogo size={48} weight='bold' />
+                        </a>
+                        <a href="https://www.facebook.com/seu_usuario" target="_blank">
+    	                    <FacebookLogo size={48} weight='bold' />
+	                    </a>
                     </div>
                 </div>
             </div>
